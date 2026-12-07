@@ -1,0 +1,7 @@
+{
+	"name": "@local/playlist-sorter",
+	"version": "1.0.1",
+	"description": "Sort and reorder your playlists: sort by artist, title, album, date and more, or move selected tracks to the top, bottom or any position. Right click a playlist > Sort playlist…, or use the button on a playlist page.",
+	"author": { "name": "Rykers81", "url": "https://github.com/Rykers81" },
+	"homepage": "https://github.com/Rykers81/tidaluna-playlist-sorter"
+}

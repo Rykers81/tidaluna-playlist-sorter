@@ -1,0 +1,7 @@
+{
+	"name": "Playlist Sorter",
+	"description": "Sort and reorder TIDAL playlists",
+	"author": { "name": "Rykers81", "url": "https://github.com/Rykers81" },
+	"homepage": "https://github.com/Rykers81/tidaluna-playlist-sorter",
+	"plugins": ["playlist-sorter"]
+}
